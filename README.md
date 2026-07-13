@@ -1,45 +1,81 @@
-# React + Vite
+# Percent Run（パーセントルン）
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 💡 キャッチコピー
+面倒な割引計算を簡単に行い、計算履歴も管理できるWebアプリです。
 
-Currently, two official plugins are available:
+## 📱 アプリURL
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://percent-run.vercel.app
 
-## React Compiler
+## 📖 アプリ概要
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Percent Runは、商品の元価格と割引率を入力することで、
+割引後の価格を簡単に計算できるアプリケーションです。
 
-## Expanding the ESLint configuration
+計算結果は履歴として保存され、あとから確認・削除できます。
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# %るん（パーセントるん）
+## 🎯 開発背景
 
-割引計算を簡単にできる Web アプリケーション。
+日常の買い物で発生する割引計算を簡単にしたいと考え、
+誰でも直感的に利用できる割引計算アプリを開発しました。
 
-## 🎯 機能
+## ✨ 主な機能
 
-- 割引計算：元価と割引率から割引後価格を自動計算
-- 計算履歴の保存・表示
-- 履歴削除機能
-- レスポンシブ設計
+- 割引価格の計算
+- 割引率の計算
+- 計算履歴の保存
+- 計算履歴の表示
+- 計算履歴の削除
+- 入力チェック
 
-## 🛠️ 使用技術
+## 🛠 使用技術
 
-- フロント：React 18 + Vite + Axios
-- バック：Spring Boot + Java + H2 Database
+### フロントエンド
+- React
+- Vite
+- Axios
 
-## 🚀 本番環境
-- フロント：http://localhost:5173
-- バック：http://localhost:8080
+### バックエンド
+- Java
+- Spring Boot
+- Spring Data JPA
 
-## 📋 セットアップ
+### データベース
+- H2 Database
 
-### フロント側
-```bash
+### インフラ
+- Vercel
+- Railway
+
+## 🖼 アプリ画面
+
+<img width="868" height="1326" alt="S__96731140" src="https://github.com/user-attachments/assets/77426522-c0fb-44ce-8fd0-074959de3e2b" />
+<img width="869" height="1522" alt="S__96731141" src="https://github.com/user-attachments/assets/b67de9d8-bb06-4e28-a158-2ad20487104b" />
+<img width="869" height="1063" alt="S__96731142" src="https://github.com/user-attachments/assets/5f05127e-e6e3-4bd2-8ced-8eabb6eed14c" />
+（ここにスクリーンショット）
+
+## 🏗 インフラ構成図
+
+<img width="1001" height="571" alt="基本設定（システム構成・画面遷移・ER図）-システム構成図（安次富） drawio (1)" src="https://github.com/user-attachments/assets/c803cf43-429c-4330-a8d0-789a3d35d9e0" />
+（ここに構成図画像）
+
+## 🗂 ER図
+
+<img width="621" height="311" alt="基本設定（システム構成・画面遷移・ER図）-ER図（安次富） drawio (1)" src="https://github.com/user-attachments/assets/d45f30ad-9051-451c-b570-2bfe5031a16f" />
+（ここにER図画像）
+
+## 🚀 起動方法
+<img width="869" height="1063" alt="S__96731142" src="https://github.com/user-attachments/assets/cab5257a-3b1d-4d84-8115-25f14cfc0830" />
+
+### フロントエンド
+
 npm install
 npm run dev
-### バック側
-```bash
+
+### バックエンド
+
 mvn spring-boot:run
+
+## 👤 作者
+
+megu
