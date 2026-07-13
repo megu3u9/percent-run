@@ -65,7 +65,6 @@ Percent Runは、商品の元価格と割引率を入力することで、
 （ここにER図画像）
 
 ## 🚀 起動方法
-<img width="869" height="1063" alt="S__96731142" src="https://github.com/user-attachments/assets/cab5257a-3b1d-4d84-8115-25f14cfc0830" />
 
 ### フロントエンド
 
